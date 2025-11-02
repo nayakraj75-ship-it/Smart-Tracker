@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SmartTrackr - Your One-File Task & Project Tracker</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        font-family: 'Inter', sans-serif;
+      }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div class="bg-slate-50 text-gray-800 antialiased">
+      
+      <!-- Header -->
+      <header class="bg-white/80 backdrop-blur-md sticky top-0 z-50 border-b border-slate-200">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+          <a href="#" class="text-2xl font-bold text-slate-900">
+            SmartTrackr
+          </a>
+          <nav class="hidden md:flex items-center space-x-8">
+            <a href="#features" class="text-slate-600 hover:text-blue-600 transition-colors duration-300">Features</a>
+            <a href="#demo" class="text-slate-600 hover:text-blue-600 transition-colors duration-300">Demo</a>
+            <a href="#how-it-works" class="text-slate-600 hover:text-blue-600 transition-colors duration-300">How It Works</a>
+            <a href="#pricing" class="text-slate-600 hover:text-blue-600 transition-colors duration-300">Pricing</a>
+            <a href="https://payhip.com/your-product-link" target="_blank" rel="noopener noreferrer" class="bg-blue-600 text-white font-semibold px-5 py-2 rounded-lg hover:bg-blue-700 transition-all duration-300 shadow-sm hover:shadow-md">
+              Get It Now
+            </a>
+          </nav>
+          <div class="md:hidden">
+            <button id="mobile-menu-button" class="text-slate-800 focus:outline-none">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path id="mobile-menu-icon" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-200">
+          <div class="container mx-auto px-6 py-4 flex flex-col items-center space-y-4">
+            <a href="#features" class="text-slate-600 hover:text-blue-600 transition-colors duration-300">Features</a>
+            <a href="#demo" class="text-slate-600 hover:text-blue-600 transition-colors duration-300">Demo</a>
+            <a href="#how-it-works" class="text-slate-600 hover:text-blue-600 transition-colors duration-300">How It Works</a>
+            <a href="#pricing" class="text-slate-600 hover:text-blue-600 transition-colors duration-300">Pricing</a>
+            <a href="https://payhip.com/your-product-link" target="_blank" rel="noopener noreferrer" class="w-full text-center bg-blue-600 text-white font-semibold px-5 py-3 rounded-lg hover:bg-blue-700 transition-all duration-300 shadow-sm hover:shadow-md">
+              Get It Now
+            </a>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <!-- Hero Section -->
+        <section class="py-20 md:py-32 bg-white">
+          <div class="container mx-auto px-6 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold text-slate-900 mb-4 leading-tight">
+              SmartTrackr
+            </h1>
+            <p class="text-lg md:text-2xl text-slate-600 mb-6 max-w-3xl mx-auto">
+              Your One-File Task & Project Tracker — Runs Offline
+            </p>
+            <p class="text-md md:text-lg text-slate-500 mb-10 max-w-2xl mx-auto">
+              A simple, powerful HTML-based tracker for engineers, freelancers, and students. Manage tasks efficiently without logins, internet, or subscriptions.
+            </p>
+            <a href="#pricing" class="bg-blue-600 text-white font-bold py-4 px-10 rounded-lg text-lg hover:bg-blue-700 transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-xl">
+              Buy Now for ₹499
+            </a>
+          </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" class="py-20 md:py-28">
+          <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+              <h2 class="text-3xl md:text-4xl font-bold text-slate-900">Why SmartTrackr?</h2>
+              <p class="text-lg text-slate-500 mt-4 max-w-2xl mx-auto">Everything you need for efficient task management, nothing you don't.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+              <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-lg transition-shadow duration-300 border border-slate-100">
+                <div class="bg-blue-100 text-blue-600 w-12 h-12 rounded-full flex items-center justify-center mb-5">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M5.636 18.364a9 9 0 010-12.728m12.728 0a9 9 0 010 12.728m-9.9-2.829a5 5 0 010-7.07m7.072 0a5 5 0 010 7.07M15 12a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
+                </div>
+                <h3 class="text-xl font-semibold text-slate-900 mb-3">100% Offline Functionality</h3>
+                <p class="text-slate-500">Work anywhere, anytime. No internet connection required. Your data stays with you.</p>
+              </div>
+              <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-lg transition-shadow duration-300 border border-slate-100">
+                <div class="bg-blue-100 text-blue-600 w-12 h-12 rounded-full flex items-center justify-center mb-5">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M8 14v3m4-3v3m4-3v3M3 21h18M3 10h18M3 7l9-4 9 4M4 10h16v11H4V10z" /></svg>
+                </div>
+                <h3 class="text-xl font-semibold text-slate-900 mb-3">Saves Data Locally</h3>
+                <p class="text-slate-500">No accounts, no logins. All your tasks are saved securely in a single file on your device.</p>
+              </div>
+              <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-lg transition-shadow duration-300 border border-slate-100">
+                <div class="bg-blue-100 text-blue-600 w-12 h-12 rounded-full flex items-center justify-center mb-5">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12" /></svg>
+                </div>
+                <h3 class="text-xl font-semibold text-slate-900 mb-3">Exports Reports to CSV</h3>
+                <p class="text-slate-500">Easily export your project data to CSV for reporting, analysis, or sharing with clients.</p>
+              </div>
+              <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-lg transition-shadow duration-300 border border-slate-100">
+                <div class="bg-blue-100 text-blue-600 w-12 h-12 rounded-full flex items-center justify-center mb-5">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" /></svg>
+                </div>
+                <h3 class="text-xl font-semibold text-slate-900 mb-3">Clean & Responsive</h3>
+                <p class="text-slate-500">A minimal, intuitive interface that looks and works great on desktops, tablets, and phones.</p>
+              </div>
+              <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-lg transition-shadow duration-300 border border-slate-100">
+                <div class="bg-blue-100 text-blue-600 w-12 h-12 rounded-full flex items-center justify-center mb-5">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v.01" /></svg>
+                </div>
+                <h3 class="text-xl font-semibold text-slate-900 mb-3">One-Time Purchase</h3>
+                <p class="text-slate-500">Pay once, own it forever. No subscriptions, no recurring fees, no hidden costs. Ever.</p>
+              </div>
+              <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-lg transition-shadow duration-300 border border-slate-100">
+                <div class="bg-blue-100 text-blue-600 w-12 h-12 rounded-full flex items-center justify-center mb-5">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" /></svg>
+                </div>
+                <h3 class="text-xl font-semibold text-slate-900 mb-3">Ideal for Professionals</h3>
+                <p class="text-slate-500">Perfect for freelancers, site engineers, and students who need a reliable, offline-first tracker.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Demo Section -->
+        <section id="demo" class="py-20 md:py-28 bg-white">
+          <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+              <h2 class="text-3xl md:text-4xl font-bold text-slate-900">See It In Action</h2>
+              <p class="text-lg text-slate-500 mt-4 max-w-2xl mx-auto">A clean, focused interface designed to help you get things done.</p>
+            </div>
+            <div class="max-w-5xl mx-auto">
+              <img src="https://picsum.photos/seed/smarttrackr/1200/800" alt="SmartTrackr Application Demo" class="rounded-xl shadow-2xl border-4 border-white transform hover:scale-105 transition-transform duration-500" />
+            </div>
+          </div>
+        </section>
+
+        <!-- How It Works Section -->
+        <section id="how-it-works" class="py-20 md:py-28">
+          <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+              <h2 class="text-3xl md:text-4xl font-bold text-slate-900">Simple Steps to Get Started</h2>
+              <p class="text-lg text-slate-500 mt-4 max-w-2xl mx-auto">Up and running in less than a minute. It's that simple.</p>
+            </div>
+            <div class="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-1 gap-12">
+              <div class="text-center md:text-left">
+                <div class="flex items-center justify-center md:justify-start mb-4">
+                  <div class="w-12 h-12 rounded-full bg-blue-600 text-white flex items-center justify-center font-bold text-xl">1</div>
+                  <h3 class="text-xl font-semibold text-slate-900 ml-4">Download</h3>
+                </div>
+                <p class="text-slate-500 md:pl-16">After purchase, you get a single HTML file. Save it anywhere on your computer.</p>
+              </div>
+              <div class="text-center md:text-left">
+                <div class="flex items-center justify-center md:justify-start mb-4">
+                  <div class="w-12 h-12 rounded-full bg-blue-600 text-white flex items-center justify-center font-bold text-xl">2</div>
+                  <h3 class="text-xl font-semibold text-slate-900 ml-4">Open in Browser</h3>
+                </div>
+                <p class="text-slate-500 md:pl-16">Just double-click the file to open it in your favorite web browser. No installation needed.</p>
+              </div>
+              <div class="text-center md:text-left">
+                <div class="flex items-center justify-center md:justify-start mb-4">
+                  <div class="w-12 h-12 rounded-full bg-blue-600 text-white flex items-center justify-center font-bold text-xl">3</div>
+                  <h3 class="text-xl font-semibold text-slate-900 ml-4">Start Tracking</h3>
+                </div>
+                <p class="text-slate-500 md:pl-16">Begin adding tasks and projects immediately. All changes are saved automatically in the file.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Testimonial Section -->
+        <section id="testimonial" class="bg-white py-20 md:py-28">
+          <div class="container mx-auto px-6">
+            <div class="max-w-3xl mx-auto text-center">
+              <svg class="mx-auto h-12 w-12 text-blue-200" fill="currentColor" viewBox="0 0 32 32" aria-hidden="true">
+                <path d="M9.352 4C4.456 7.456 1 13.12 1 19.36c0 5.088 3.072 8.064 6.624 8.064 3.36 0 5.856-2.688 5.856-5.856 0-3.168-2.208-5.472-5.088-5.472-.576 0-1.344.096-1.536.192.48-3.264 3.552-7.104 6.624-9.024L9.352 4zm16.512 0c-4.896 3.456-8.352 9.12-8.352 15.36 0 5.088 3.072 8.064 6.624 8.064 3.36 0 5.856-2.688 5.856-5.856 0-3.168-2.208-5.472-5.088-5.472-.576 0-1.344.096-1.536.192.48-3.264 3.552-7.104 6.624-9.024L25.864 4z" />
+              </svg>
+              <blockquote class="mt-6">
+                <p class="text-2xl font-medium text-slate-900">
+                  “It’s so easy and reliable! Perfect for project tracking.”
+                </p>
+              </blockquote>
+              <footer class="mt-6">
+                <div class="md:flex md:items-center md:justify-center">
+                  <div class="md:flex-shrink-0">
+                    <img class="mx-auto h-12 w-12 rounded-full" src="https://i.pravatar.cc/150?u=rohan" alt="Rohan, Freelancer" />
+                  </div>
+                  <div class="mt-3 text-center md:mt-0 md:ml-4 md:flex md:items-center">
+                    <div class="text-base font-medium text-slate-900">Rohan</div>
+                    <svg class="hidden md:block mx-1 h-5 w-5 text-blue-600" fill="currentColor" viewBox="0 0 20 20">
+                      <path d="M11 0h3L9 20H6l5-20z" />
+                    </svg>
+                    <div class="text-base text-slate-500">Freelancer</div>
+                  </div>
+                </div>
+              </footer>
+            </div>
+          </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section id="pricing" class="py-20 md:py-28">
+          <div class="container mx-auto px-6">
+            <div class="max-w-2xl mx-auto text-center bg-white p-10 md:p-16 rounded-xl shadow-lg border border-slate-100">
+              <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">One-Time Purchase</h2>
+              <p class="text-slate-500 mb-8 text-lg">
+                Get lifetime access to SmartTrackr. No subscriptions, no renewals.
+              </p>
+              <div class="my-8">
+                <span class="text-5xl md:text-6xl font-extrabold text-slate-900">₹499</span>
+                <span class="text-slate-500">/ lifetime</span>
+              </div>
+              <a href="https://payhip.com/your-product-link" target="_blank" rel="noopener noreferrer" class="w-full bg-blue-600 text-white font-bold py-4 px-10 rounded-lg text-lg hover:bg-blue-700 transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-xl inline-block">
+                Unlock Lifetime Access
+              </a>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- Footer -->
+      <footer class="bg-white border-t border-slate-200">
+        <div class="container mx-auto px-6 py-8">
+          <div class="flex flex-col md:flex-row justify-between items-center text-center md:text-left">
+            <div class="mb-4 md:mb-0">
+              <p class="text-slate-500">
+                &copy; <span id="current-year"></span> SmartTrackr. All rights reserved.
+              </p>
+            </div>
+            <div>
+              <a href="mailto:raj@example.com" class="text-slate-600 hover:text-blue-600 transition-colors duration-300">
+                Contact: raj@example.com
+              </a>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script>
+      // Mobile Menu Toggle
+      const menuButton = document.getElementById('mobile-menu-button');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const menuIcon = document.getElementById('mobile-menu-icon');
+      const openIconPath = "M4 6h16M4 12h16m-7 6h7";
+      const closeIconPath = "M6 18L18 6M6 6l12 12";
+
+      menuButton.addEventListener('click', () => {
+        const isNowHidden = mobileMenu.classList.toggle('hidden');
+        menuIcon.setAttribute('d', isNowHidden ? openIconPath : closeIconPath);
+      });
+
+      // Close mobile menu when a link is clicked
+      const mobileNavLinks = mobileMenu.querySelectorAll('a');
+      mobileNavLinks.forEach(link => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.add('hidden');
+          menuIcon.setAttribute('d', openIconPath);
+        });
+      });
+
+      // Footer Year
+      document.getElementById('current-year').textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
